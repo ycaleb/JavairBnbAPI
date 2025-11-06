@@ -11,9 +11,9 @@ import java.util.Date;
 @Component
 public class JwtUtil {
 
-    private final String secret = "minhaChaveSecreta1234567890123456"; // >= 32 bytes (256 bits)
+    private final String secret = "xYq3b8VZ8rPZfW4a1VdJQp5t+fQ8M7eCs9jN2rXbP1KqZt3zV0yRkUo+MfYxLp9Z";
     private final SecretKey key = Keys.hmacShaKeyFor(secret.getBytes(StandardCharsets.UTF_8));
-    private final long expirationMs = 86400000; // 1 dia
+    private final long expirationMs = 86400000;
 
     public String generateToken(String userId) {
         return Jwts.builder()
